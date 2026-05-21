@@ -1,35 +1,32 @@
 
-# Gold Price Tracker Webpage Blueprint
+# Random Number Generator Blueprint
 
 ## Overview
 
-This document outlines the plan for creating a modern, visually appealing, and functional webpage to track the price of gold. The application will be built using React and will feature a real-time price display and a historical price chart.
+This document outlines the plan for creating a simple and clean webpage that generates a random number at the click of a button.
 
 ## Design and Features
 
 ### Visual Design
 
-*   **Theme:** The application will have a "gold" and "dark" theme, using a palette of gold, yellow, and dark grays to create a premium feel.
-*   **Typography:** We'll use a clean and modern font, with a large, bold font for the current price to make it the focal point.
-*   **Layout:** A responsive, single-page layout that looks great on both desktop and mobile devices. We will use a card-based design to present information clearly.
-*   **Iconography:** Icons will be used to enhance the user interface and improve usability.
+*   **Theme:** A minimalist and modern design.
+*   **Typography:** Clear and legible font for the generated number.
+*   **Layout:** A simple, centered layout.
 
 ### Features
 
-*   **Real-time Gold Price:** A component to display the current price of gold, which will be updated in real-time.
-*   **Historical Price Chart:** An interactive chart to visualize the historical price of gold over different time periods (e.g., 1 day, 1 week, 1 month, 1 year).
-*   **Data Source:** We will use a mock API for now to provide the gold price data. This can be easily replaced with a real-time data provider.
+*   **Random Number Display:** A section to display the generated random number.
+*   **Generate Button:** A button to trigger the generation of a new random number.
 
 ## Technology Stack
 
 *   **Frontend:** React (with Vite)
-*   **Charting:** Recharts
-*   **Styling:** CSS with a modern, component-based approach.
+*   **Styling:** CSS
 
 ## Plan for Current Request
 
-The user wants to build a webpage to track gold prices. Here is the plan:
+The user wants to build a random number generator from scratch. Here is the plan:
 
-1.  **Install Dependencies:** Install `recharts` for charting.
-2.  **Update `index.html`:** Change the title to "Gold Price Tracker".
-3.  **Update `App.tsx` and CSS:** Refactor `App.tsx` and its CSS to create the main layout for the gold price tracker. This will include a title, a placeholder for the price, and a placeholder for the chart.
+1.  **Clean up existing files:** Remove files and code related to the previous price tracker application.
+2.  **Implement the UI:** Update `App.tsx` to include a display for the random number and a button to generate it.
+3.  **Add Styling:** Update `App.css` with styles for the new UI elements.
